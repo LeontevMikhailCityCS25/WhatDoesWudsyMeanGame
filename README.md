@@ -45,4 +45,4 @@ Human and LLM results and GPT-4's elicited rules come from the authors' public r
 [[LINK TO THEIR GITHUB REPO]](https://github.com/mariebiscuit/calibration-rule-learning). All credit for the data goes to the original authors. This project only reproduces the task interactively, for teaching purposes.
 
 ## AI disclaimer
-The game was vibecoded using [CLAUDE](claude.ai/).
+The game was vibecoded using [CLAUDE](https://claude.ai/).
