@@ -25,6 +25,8 @@ A browser game that lets you take the concept-learning experiment from **Piantad
 
 Open `index.html` in any modern browser.
 
+You can try web version: [link](https://claude.ai/artifact/VnoVw6pkZeQYfjXKzsBMgp)
+
 ## Differences from the original experiment
 
 - **Random sets:** each game draws new random sets, while PTG16 used two fixed lists per rule. Comparisons with the paper's results are therefore approximate.
